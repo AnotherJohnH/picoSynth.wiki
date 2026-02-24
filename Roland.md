@@ -1,1 +1,3 @@
-Some [history](https://www.roland.com/uk/company/history/)
+Roland was founded in 1972...
+* [history](https://www.roland.com/uk/company/history/)
+* [museum](https://www.roland.com/uk/company/museum/)

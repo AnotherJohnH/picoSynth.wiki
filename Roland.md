@@ -1,4 +1,4 @@
-In 1972 Roland was founded by Ikutaro Kakehashi in Osaka, Japan.
+In 1972 Roland was founded by engineer Ikutaro Kakehashi in Osaka, Japan.
 
 ##  Interesting synths
 |Model|Year|Type|Synthesis|MIDI|

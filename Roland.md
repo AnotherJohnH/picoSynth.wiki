@@ -5,6 +5,7 @@ In 1972 Roland was founded by engineer Ikutaro Kakehashi in Osaka, Japan.
 |---|---|---|---|---|---|
 |SH-1000|1973|Keys|1|Analogue subtractive|-|
 |CR-78|1978|Drum|?|Analogue subtractive|-|
+|Jupiter-4|1978|Keys|4|Analogue subtractive|-|
 |TR-808|1980|Drum|12|Analogue subtractive|-|
 |TB-303|1981|Bass|1|Analogue subtractive|-|
 |TR-606|1981|Drum|6|Analogue subtractive|-|

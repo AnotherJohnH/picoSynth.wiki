@@ -1,9 +1,6 @@
-In 1972 Roland was founded by Ikutaro Kakehashi in Osaka, Japan. 
-* [history](https://www.roland.com/uk/company/history/)
-* [museum](https://www.roland.com/uk/company/museum/)
+In 1972 Roland was founded by Ikutaro Kakehashi in Osaka, Japan.
 
-Interesting synths...
-
+# Interesting synths
 |Synth|Year|Type|Synthesis|
 |---|---|---|---|
 |TB-303|1981|Bass|Analogue subtractive|
@@ -14,3 +11,6 @@ Interesting synths...
 |Juno-106|1984|Poly (6)|Analogue subtractive|
 |D50|1987|Poly (16)|Digital sample subtractive|
 
+# External links
+* [history](https://www.roland.com/uk/company/history/)
+* [museum](https://www.roland.com/uk/company/museum/)

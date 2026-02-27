@@ -5,12 +5,12 @@ In 1972 Roland was founded by engineer Ikutaro Kakehashi in Osaka, Japan.
 |---|---|---|---|---|---|---|---|---|
 |SH-1000|1973|Mono|Subtractive|1|1|LP|1|-|
 |Jupiter-4|1978|Poly 4|Subtractive|1|1|HP + LP|2|-|
-|TB-303|1981|Mono|Subtractive|0|1|HP + LP 18|1|-|-|
-|Jupiter-8|1981|Poly 8|Subtractive|1|2|HP + LP 12/24|2|-|
-|SH-101|1982|Mono|Subtractive|1|1|LP 24|1|-|
-|Juno-60|1982|Poly 6|Subtractive|1|1|LP 24|1|-|
-|Jupiter-6|1983|Poly 6|Subtractive|2|2|-|2|Y|
-|Juno-106|1984|Poly 6|Subtractive|1|1|LP 24|1|Y|
+|TB-303|1981|Mono|Subtractive|0|1|HP+LP18|1|-|-|
+|Jupiter-8|1981|Poly 8|Subtractive|1|2|HP+LP12/24|2|-|
+|SH-101|1982|Mono|Subtractive|1|1|LP24|1|-|
+|Juno-60|1982|Poly 6|Subtractive|1|1|LP24|1|-|
+|Jupiter-6|1983|Poly 6|Subtractive|2|2|LP/BP/HP|2|Y|
+|Juno-106|1984|Poly 6|Subtractive|1|1|HP+LP 24|1|Y|
 |D50|1987|Poly 16|Sample+Subtractive|-|-|-|-|Y|
 
 ##  Drum machines

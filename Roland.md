@@ -5,7 +5,7 @@ In 1972 Roland was founded by engineer Ikutaro Kakehashi in Osaka, Japan.
 |---|---|---|---|---|---|---|---|---|
 |SH-1000|1973|Mono|Subtractive|1|1|LP|1|-|
 |Jupiter-4|1978|Poly 4|Subtractive|1|1|HP + LP|2|-|
-|TB-303|1981|Mono|Subtractive|0|1|HP+LP18|1|-|-|
+|TB-303|1981|Mono|Subtractive|-|1|HP+LP18|1|-|-|
 |Jupiter-8|1981|Poly 8|Subtractive|1|2|HP+LP12/24|2|-|
 |SH-101|1982|Mono|Subtractive|1|1|LP24|1|-|
 |Juno-60|1982|Poly 6|Subtractive|1|1|LP24|1|-|

@@ -11,7 +11,7 @@ In 1972 Roland was founded by engineer Ikutaro Kakehashi in Osaka, Japan.
 |Juno-60|1982|Poly 6|Subtractive|1|1|LP24|1|-|
 |Jupiter-6|1983|Poly 6|Subtractive|2|2|LP/BP/HP|2|Y|
 |Juno-106|1984|Poly 6|Subtractive|1|1|HP+LP 24|1|Y|
-|D50|1987|Poly 16|Sample+Subtractive|3|2|1|1|Y|
+|D50|1987|Poly 16|Sample+Subtractive|3PV|2|1|1|Y|
 
 ##  Early drum machines
 |Model|Year|Type|Voices|Synthesis|MIDI|

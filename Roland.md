@@ -1,6 +1,6 @@
 In 1972 Roland was founded by engineer Ikutaro Kakehashi in Osaka, Japan.
 
-##  Interesting synths
+##  Early synths
 |Model|Year|Type|Synthesis|LFO|VCO|VCF|ENV|MIDI|
 |---|---|---|---|---|---|---|---|---|
 |SH-1000|1973|Mono|Subtractive|1|1|LP|1|-|
@@ -13,7 +13,7 @@ In 1972 Roland was founded by engineer Ikutaro Kakehashi in Osaka, Japan.
 |Juno-106|1984|Poly 6|Subtractive|1|1|HP+LP 24|1|Y|
 |D50|1987|Poly 16|Sample+Subtractive|3|2|1|1|Y|
 
-##  Drum machines
+##  Early drum machines
 |Model|Year|Type|Voices|Synthesis|MIDI|
 |---|---|---|---|---|---|
 |CR-78|1978|Drum|?|Analogue subtractive|-|

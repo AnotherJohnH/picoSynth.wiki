@@ -16,10 +16,10 @@ In 1972 Roland was founded by engineer Ikutaro Kakehashi in Osaka, Japan.
 ##  Early drum machines
 |Model|Year|Type|Voices|Synthesis|MIDI|
 |---|---|---|---|---|---|
-|CR-78|1978|Drum|?|Subtractive|-|
-|TR-808|1980|Drum|12|Subtractive|-|
-|TR-606|1981|Drum|6|Subtractive|-|
-|TR-909|1983|Drum|11|Subtractive+Sample|Y|
+|CR-78|1978|Drum|14|Analogue|-|
+|TR-808|1980|Drum|12|Analogue|-|
+|TR-606|1981|Drum|6|Analogue|-|
+|TR-909|1983|Drum|11|Analogue+Sample|Y|
 |TR-707|1985|Drum|10|Sample|Y|
 |TR-505|1986|Drum|8|Sample|Y|
 

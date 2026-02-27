@@ -1,17 +1,17 @@
 In 1972 Roland was founded by engineer Ikutaro Kakehashi in Osaka, Japan.
 
 ##  Interesting synths
-|Model|Year|Type|Voices|Synthesis|LFO|VCO|VCF|ENV|MIDI|
-|---|---|---|---|---|---|---|---|---|---|
-|SH-1000|1973|Keys|1|Analogue subtractive|-|-|-|-|-|
-|Jupiter-4|1978|Keys|4|Analogue subtractive|1|1|-|2|-|
-|TB-303|1981|Bass|1|Analogue subtractive|0|1|HP + LP 18|1|-|-|
-|Jupiter-8|1981|Keys|8|Analogue subtractive|1|2|HP + LP 12/24|2|-|
-|SH-101|1982|Keys|1|Analogue subtractive|1|1|LP 24|1|-|
-|Juno-60|1982|Keys|6|Analogue subtractive|1|1|LP 24|1|-|
-|Jupiter-6|1983|Keys|6|Analogue subtractive|2|2|-|2|Y|
-|Juno-106|1984|Keys|6|Analogue subtractive|1|1|LP 24|1|Y|
-|D50|1987|Keys|16|Digital sample subtractive|-|-|-|-|Y|
+|Model|Year|Type|Synthesis|LFO|VCO|VCF|ENV|MIDI|
+|---|---|---|---|---|---|---|---|---|
+|SH-1000|1973|Mono|Subtractive|-|-|-|-|-|
+|Jupiter-4|1978|Poly 4|Subtractive|1|1|-|2|-|
+|TB-303|1981|Mono|Subtractive|0|1|HP + LP 18|1|-|-|
+|Jupiter-8|1981|Poly 8|Subtractive|1|2|HP + LP 12/24|2|-|
+|SH-101|1982|Mono|Subtractive|1|1|LP 24|1|-|
+|Juno-60|1982|Poly 6|Subtractive|1|1|LP 24|1|-|
+|Jupiter-6|1983|Poly 6|Subtractive|2|2|-|2|Y|
+|Juno-106|1984|Poly 6|Subtractive|1|1|LP 24|1|Y|
+|D50|1987|Poly 16|Sample+Subtractive|-|-|-|-|Y|
 
 ##  Drum machines
 |Model|Year|Type|Voices|Synthesis|MIDI|
